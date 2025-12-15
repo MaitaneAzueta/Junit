@@ -5,4 +5,5 @@
  * 
  */
 module EjercicioCalc {
+	requires junit;
 }
